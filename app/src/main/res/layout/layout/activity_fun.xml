@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/fun"
+        tools:context=".Fun">
+
+    <LinearLayout
+        android:layout_width="267dp"
+        android:layout_height="7000dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="107dp"
+        android:layout_marginTop="300dp"
+        android:layout_marginEnd="37dp"
+        android:layout_marginBottom="64dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/btn0"
+            android:layout_width="172dp"
+            android:layout_height="60dp"
+            android:layout_margin="11dp"
+            android:background="@drawable/cus_btn"
+            android:text="Quiz"
+            android:gravity="center"
+            android:textSize="20sp"
+            android:textStyle="bold|italic"
+
+       />
+
+
+        <TextView
+            android:id="@+id/btn1"
+            android:layout_width="172dp"
+            android:layout_height="60dp"
+            android:layout_margin="11dp"
+            android:background="@drawable/cus_btn"
+            android:text="MultiTable"
+            android:gravity="center"
+            android:textSize="20sp"
+            android:textStyle="bold|italic"
+           />
+
+        <TextView
+            android:id="@+id/btn2"
+            android:layout_width="172dp"
+            android:layout_height="60dp"
+            android:layout_margin="11dp"
+            android:background="@drawable/cus_btn"
+            android:text="BottleSpiner"
+            android:gravity="center"
+            android:textSize="20sp"
+            android:textStyle="bold|italic"/>
+
+        <TextView
+            android:id="@+id/btn3"
+            android:layout_width="172dp"
+            android:layout_height="60dp"
+            android:layout_margin="11dp"
+            android:background="@drawable/cus_btn"
+            android:text="TicTacToe"
+            android:gravity="center"
+            android:textSize="20sp"
+            android:textStyle="bold|italic"/>
+
+        <TextView
+            android:id="@+id/btn4"
+            android:layout_width="156dp"
+            android:layout_height="60dp"
+            android:background="@drawable/cus_btn"
+            android:layout_margin="11dp"
+            android:text="Calc"
+            android:gravity="center"
+            android:textSize="20sp"
+            android:textStyle="bold|italic"/>
+    </LinearLayout>
+
+</RelativeLayout>

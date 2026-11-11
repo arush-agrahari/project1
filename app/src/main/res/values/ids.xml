@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="result_tv" type="id" />
+    <item name="solution_tv" type="id" />
+    <item name="button_c" type="id" />
+    <item name="button_dot" type="id" />
+    <item name="button_open_bracket" type="id" />
+</resources>
